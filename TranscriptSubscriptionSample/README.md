@@ -31,6 +31,22 @@ This sample demonstrates how to create a transcript subscription using the Graph
 5. Once the resource is provisioned, go to the resource and navigate to "Channels" by expanding "Settings".
 6. Select "Microsoft Teams". Go to "Calling" tab and enable "Allow calling". Add the callback URL and press "Apply".
 
+### Configure Application Access Policy
+
+1. Connect to Skype for Business PowerShell with an administrator account. For details, please see [Manage Skype for Business Online with PowerShell](https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-managing-teams)
+2. To create an application access policy, please run: 
+   ```
+   New-CsApplicationAccessPolicy -Identity "RealtimeTranscriptSubscriptionPolicy" -AppIds "<appId>" -Description "Some description"
+   ```
+3. To grant the policy to the designated identity please run:
+   ```
+   Grant-CsApplicationAccessPolicy -PolicyName "RealtimeTranscriptSubscriptionPolicy" -Identity "00c671a4-7df2-4ced-94c3-5683ec4b0422"
+   ```
+4. Alternatively, to grant the policy to the entire test tenant, please run:
+   ```
+   Grant-CsApplicationAccessPolicy -PolicyName "RealtimeTranscriptSubscriptionPolicy" -Global
+   ```
+
 ### Configure your development environment
 
 1. Clone this repository to your local machine.
