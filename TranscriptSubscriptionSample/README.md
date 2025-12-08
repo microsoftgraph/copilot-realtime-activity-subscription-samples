@@ -40,7 +40,7 @@ This sample demonstrates how to create a transcript subscription using the Graph
    ```
 3. To grant the policy to the designated identity please run:
    ```
-   Grant-CsApplicationAccessPolicy -PolicyName "RealtimeTranscriptSubscriptionPolicy" -Identity "00c671a4-7df2-4ced-94c3-5683ec4b0422"
+   Grant-CsApplicationAccessPolicy -PolicyName "RealtimeTranscriptSubscriptionPolicy" -Identity <userId>
    ```
 4. Alternatively, to grant the policy to the entire test tenant, please run:
    ```
