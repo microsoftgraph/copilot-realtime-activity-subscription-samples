@@ -9,7 +9,7 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.Graph.Beta" Version="5.120.0-preview" />
         <PackageReference Include="Microsoft.Identity.Client" Version="4.67.2" />
-        <PackageReference Include="Microsoft.Identity.Web" Version="2.15.3" />
+        <PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
         <PackageReference Include="Microsoft.Identity.Web.UI" Version="2.15.3" />
         <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="8.0.0" />
     </ItemGroup>
